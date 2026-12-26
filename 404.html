@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script>
+    var stripToday = (function() {
+        var parts = {};
+        new Intl.DateTimeFormat('en-US', {
+            timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit'
+        }).formatToParts(new Date()).forEach(function(p) { parts[p.type] = p.value; });
+        return parts.year + '-' + parts.month + '-' + parts.day;
+    })();
+    </script>
+    <title>Page not found - A Pair of Dimes</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/strips.js" defer></script>
+</head>
+<body>
+    <header>
+        <div>
+            <h1><a href="/"><img src="/img/pair-logo.png" srcset="/img/pair-logo@2x.png 2x" width="376" height="84" alt="A Pair of Dimes" class="site-logo"></a></h1>
+            <p class="site-tagline">exploring life's paradigms</p>
+        </div>
+        <form class="strip-finder" id="strip-finder">
+            <label for="strip-code">Strip code</label>
+            <input id="strip-code" name="code" type="text" size="5" placeholder="NHV" required
+                   autocomplete="off" autocapitalize="characters" spellcheck="false" enterkeyhint="go">
+            <p role="status"></p>
+        </form>
+    </header>
+
+    <main id="not-found">
+        <h2 class="strip-title">There is no strip here.</h2>
+        <p class="strip-meta">Try the <a href="/archive/">archive</a> or <a href="/">today's strip</a>.</p>
+    </main>
+</body>
+</html>

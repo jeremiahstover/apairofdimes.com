@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script>
+    var stripToday = (function() {
+        var parts = {};
+        new Intl.DateTimeFormat('en-US', {
+            timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit'
+        }).formatToParts(new Date()).forEach(function(p) { parts[p.type] = p.value; });
+        return parts.year + '-' + parts.month + '-' + parts.day;
+    })();
+    </script>
+    <script>
+    if (stripToday < '2026-12-27') {
+        document.documentElement.hidden = true;
+        location.replace('/404.html');
+    }
+    </script>
+    <title>A full bin isn&#039;t a bargain. - A Pair of Dimes</title>
+    <meta name="description" content="A Pair of Dimes comic strip: &quot;A full bin isn&#039;t a bargain.&quot;
+Panel 1: FDR: &quot;Trash bin&#039;s packed to the lid again.&quot; / Mercury: &quot;Busy week?&quot;
+Panel 2: FDR: &quot;No, I just pay for the big bin every month. Might as well get my money&#039;s worth.&quot;
+Panel 3: Mercury: &quot;What&#039;s in there?&quot;
+Panel 4: FDR: &quot;Stuff I bought last month! A broken toaster, a jacket with a sticky zipper - didn&#039;t feel like fixing them.&quot;
+Panel 5: Mercury: &quot;So you&#039;re winning on the trash bill?&quot;
+Panel 6: FDR: &quot;By losing on everything inside it.&quot;">
+    <link rel="canonical" href="https://apairofdimes.com/9BY">
+    <link rel="alternate" type="application/rss+xml" title="A Pair of Dimes RSS" href="/feed.xml">
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/strips.js" defer></script>
+</head>
+<body>
+    <header>
+        <div>
+            <h1><a href="/"><img src="/img/pair-logo.png" srcset="/img/pair-logo@2x.png 2x" width="376" height="84" alt="A Pair of Dimes" class="site-logo"></a></h1>
+            <p class="site-tagline">exploring life's paradigms</p>
+        </div>
+        <form class="strip-finder" id="strip-finder">
+            <label for="strip-code">Strip code</label>
+            <input id="strip-code" name="code" type="text" size="5" placeholder="NHV" required
+                   autocomplete="off" autocapitalize="characters" spellcheck="false" enterkeyhint="go">
+            <p role="status"></p>
+        </form>
+    </header>
+
+    <main>
+        <h2 class="strip-title">A full bin isn&#039;t a bargain.</h2>
+
+        <div class="strip-container">
+            <img src="/img/strips/2026-12-27.png" alt="A Pair of Dimes comic strip: &quot;A full bin isn&#039;t a bargain.&quot;
+Panel 1: FDR: &quot;Trash bin&#039;s packed to the lid again.&quot; / Mercury: &quot;Busy week?&quot;
+Panel 2: FDR: &quot;No, I just pay for the big bin every month. Might as well get my money&#039;s worth.&quot;
+Panel 3: Mercury: &quot;What&#039;s in there?&quot;
+Panel 4: FDR: &quot;Stuff I bought last month! A broken toaster, a jacket with a sticky zipper - didn&#039;t feel like fixing them.&quot;
+Panel 5: Mercury: &quot;So you&#039;re winning on the trash bill?&quot;
+Panel 6: FDR: &quot;By losing on everything inside it.&quot;" title="A full bin isn&#039;t a bargain.">
+        </div>
+
+        <div class="strip-meta">
+            December 27, 2026 &middot;
+            <span class="category-badge" style="--category: #8B7500">Stewardship of Resources</span>
+            &middot; Home Economics
+        </div>
+
+        <nav class="strip-nav">
+            <a href="/TW0">&laquo; First</a><a href="/NHV">&lsaquo; Prev</a><a href="#" id="random-link">Random</a><span data-until="2026-12-28">Next &rsaquo;</span><a href="/6AC" data-from="2026-12-28" hidden>Next &rsaquo;</a><span data-until="2026-12-28">Last &raquo;</span><a href="/" data-from="2026-12-28" hidden>Last &raquo;</a>
+        </nav>
+    </main>
+
+    <footer>
+        <div class="footer-feeds">
+            <a href="/feed.xml">RSS Feed</a> &middot;
+            <a href="/archive/">Archive</a>
+        </div>
+        <div class="footer-license">
+            <strong>Good ideas are worth sharing.</strong>
+            You’re welcome to repost complete, unaltered comics for noncommercial purposes.
+            Please credit A Pair of Dimes and keep the original footer visible.
+            <a href="/sharing/" rel="license">Sharing Guidelines</a>
+        </div>
+        <div class="footer-copyright">
+            &copy; 2026 A Pair of Dimes
+        </div>
+        <script src="https://brand.dauntless.ventures/brand.js"></script>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script>
+    var stripToday = (function() {
+        var parts = {};
+        new Intl.DateTimeFormat('en-US', {
+            timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit'
+        }).formatToParts(new Date()).forEach(function(p) { parts[p.type] = p.value; });
+        return parts.year + '-' + parts.month + '-' + parts.day;
+    })();
+    </script>
+    <title>Some inflation is homegrown. - A Pair of Dimes</title>
+    <meta name="description" content="A Pair of Dimes comic strip: &quot;Some inflation is homegrown.&quot;
+Panel 1: FDR: &quot;Money runs out faster every month.&quot; / Mercury: &quot;Any idea why?&quot;
+Panel 2: FDR: &quot;Inflation! Everything costs more now.&quot;
+Panel 3: Mercury: &quot;Same bills as last year?&quot;
+Panel 4: FDR: &quot;Same ones! Plus the music. And the movies. And the photos. They&#039;re only nine dollars each.&quot;
+Panel 5: Mercury: &quot;So what grew, the prices or the list?&quot;
+Panel 6: FDR: &quot;Both. And I only blamed one.&quot;">
+    <link rel="canonical" href="https://apairofdimes.com/4ET">
+    <link rel="alternate" type="application/rss+xml" title="A Pair of Dimes RSS" href="/feed.xml">
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/strips.js" defer></script>
+</head>
+<body>
+    <header>
+        <div>
+            <h1><a href="/"><img src="/img/pair-logo.png" srcset="/img/pair-logo@2x.png 2x" width="376" height="84" alt="A Pair of Dimes" class="site-logo"></a></h1>
+            <p class="site-tagline">exploring life's paradigms</p>
+        </div>
+        <form class="strip-finder" id="strip-finder">
+            <label for="strip-code">Strip code</label>
+            <input id="strip-code" name="code" type="text" size="5" placeholder="NHV" required
+                   autocomplete="off" autocapitalize="characters" spellcheck="false" enterkeyhint="go">
+            <p role="status"></p>
+        </form>
+    </header>
+
+    <main>
+        <h2 class="strip-title">Some inflation is homegrown.</h2>
+
+        <div class="strip-container">
+            <img src="/img/strips/2026-12-24.png" alt="A Pair of Dimes comic strip: &quot;Some inflation is homegrown.&quot;
+Panel 1: FDR: &quot;Money runs out faster every month.&quot; / Mercury: &quot;Any idea why?&quot;
+Panel 2: FDR: &quot;Inflation! Everything costs more now.&quot;
+Panel 3: Mercury: &quot;Same bills as last year?&quot;
+Panel 4: FDR: &quot;Same ones! Plus the music. And the movies. And the photos. They&#039;re only nine dollars each.&quot;
+Panel 5: Mercury: &quot;So what grew, the prices or the list?&quot;
+Panel 6: FDR: &quot;Both. And I only blamed one.&quot;" title="Some inflation is homegrown.">
+        </div>
+
+        <div class="strip-meta">
+            December 24, 2026 &middot;
+            <span class="category-badge" style="--category: #8B7500">Stewardship of Resources</span>
+            &middot; Home Economics
+        </div>
+
+        <nav class="strip-nav">
+            <a href="/TW0">&laquo; First</a><a href="/A4M">&lsaquo; Prev</a><a href="#" id="random-link">Random</a><a href="/518">Next &rsaquo;</a><a href="/">Last &raquo;</a>
+        </nav>
+    </main>
+
+    <footer>
+        <div class="footer-feeds">
+            <a href="/feed.xml">RSS Feed</a> &middot;
+            <a href="/archive/">Archive</a>
+        </div>
+        <div class="footer-license">
+            <strong>Good ideas are worth sharing.</strong>
+            You’re welcome to repost complete, unaltered comics for noncommercial purposes.
+            Please credit A Pair of Dimes and keep the original footer visible.
+            <a href="/sharing/" rel="license">Sharing Guidelines</a>
+        </div>
+        <div class="footer-copyright">
+            &copy; 2026 A Pair of Dimes
+        </div>
+        <script src="https://brand.dauntless.ventures/brand.js"></script>
+    </footer>
+</body>
+</html>

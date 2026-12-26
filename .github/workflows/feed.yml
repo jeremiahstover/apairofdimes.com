@@ -1,0 +1,38 @@
+name: Feed
+
+# Adds each strip to feed.xml on its day, and after a publish.
+on:
+  schedule:
+    # Just after midnight in New York, summer and winter, then retries: GitHub can run these late or skip one.
+    - cron: '7 4,5,6,10 * * *'
+  push:
+    branches: [main]
+    paths: ['.github/feed/**', '.github/workflows/feed.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency: feed
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: php .github/feed/release.php
+      - name: Commit feed.xml if it changed
+        run: |
+          git diff --quiet -- feed.xml && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Feed: add the strip for today" -- feed.xml
+          git push
+      # GitHub turns off the schedule of a repo with no commits for 60 days. This resets the count.
+      - name: Keep the schedule on
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/feed.yml/enable"

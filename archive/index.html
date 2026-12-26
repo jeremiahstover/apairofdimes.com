@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script>
+    var stripToday = (function() {
+        var parts = {};
+        new Intl.DateTimeFormat('en-US', {
+            timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit'
+        }).formatToParts(new Date()).forEach(function(p) { parts[p.type] = p.value; });
+        return parts.year + '-' + parts.month + '-' + parts.day;
+    })();
+    </script>
+    <title>Archive - A Pair of Dimes</title>
+    <meta name="description" content="Complete archive of all A Pair of Dimes comic strips.">
+    <link rel="alternate" type="application/rss+xml" title="A Pair of Dimes RSS" href="/feed.xml">
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/strips.js" defer></script>
+</head>
+<body>
+    <header>
+        <div>
+            <h1><a href="/"><img src="/img/pair-logo.png" srcset="/img/pair-logo@2x.png 2x" width="376" height="84" alt="A Pair of Dimes" class="site-logo"></a></h1>
+            <p class="site-tagline">exploring life's paradigms</p>
+        </div>
+        <form class="strip-finder" id="strip-finder">
+            <label for="strip-code">Strip code</label>
+            <input id="strip-code" name="code" type="text" size="5" placeholder="NHV" required
+                   autocomplete="off" autocapitalize="characters" spellcheck="false" enterkeyhint="go">
+            <p role="status"></p>
+        </form>
+    </header>
+
+    <main>
+        <h2 class="strip-title">Archive</h2>
+        <table class="archive-table">
+            <thead>
+                <tr>
+                    <th scope="col">Date</th>
+                    <th scope="col">Title</th>
+                    <th scope="col">Strip code</th>
+                    <th scope="col">Category</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr class="archive-month"><th colspan="4" scope="rowgroup">December 2026</th></tr>
+                <tr data-from="2026-12-31" hidden>
+                    <td class="archive-date">Dec 31</td>
+                    <td><a href="/1QN">The Automatic Transfer</a></td>
+                    <td class="archive-code">1QN</td>
+                    <td><span class="category-badge" style="--category: #8B7500">Stewardship of Resources</span></td>
+                </tr>
+                <tr data-from="2026-12-30" hidden>
+                    <td class="archive-date">Dec 30</td>
+                    <td><a href="/VFH">The Consumer Default</a></td>
+                    <td class="archive-code">VFH</td>
+                    <td><span class="category-badge" style="--category: #8B7500">Stewardship of Resources</span></td>
+                </tr>
+                <tr data-from="2026-12-29" hidden>
+                    <td class="archive-date">Dec 29</td>
+                    <td><a href="/VBW">A Stitch in Time</a></td>
+                    <td class="archive-code">VBW</td>
+                    <td><span class="category-badge" style="--category: #8B7500">Stewardship of Resources</span></td>
+                </tr>
+                <tr data-from="2026-12-28" hidden>
+                    <td class="archive-date">Dec 28</td>
+                    <td><a href="/6AC">The Household Stash</a></td>
+                    <td class="archive-code">6AC</td>
+                    <td><span class="category-badge" style="--category: #8B7500">Stewardship of Resources</span></td>
+                </tr>
+                <tr data-from="2026-12-27" hidden>
+                    <td class="archive-date">Dec 27</td>
+                    <td><a href="/9BY">The Cost of Disposal</a></td>
+                    <td class="archive-code">9BY</td>
+                    <td><span class="category-badge" style="--category: #8B7500">Stewardship of Resources</span></td>
+                </tr>
+                <tr>
+                    <td class="archive-date">Dec 26</td>
+                    <td><a href="/NHV">Reduce Before Reuse</a></td>
+                    <td class="archive-code">NHV</td>
+                    <td><span class="category-badge" style="--category: #8B7500">Stewardship of Resources</span></td>
+                </tr>
+                <tr>
+                    <td class="archive-date">Dec 25</td>
+                    <td><a href="/518">Wealth Is What You Keep</a></td>
+                    <td class="archive-code">518</td>
+                    <td><span class="category-badge" style="--category: #8B7500">Stewardship of Resources</span></td>
+                </tr>
+                <tr>
+                    <td class="archive-date">Dec 24</td>
+                    <td><a href="/4ET">Subscription Blindness</a></td>
+                    <td class="archive-code">4ET</td>
+                    <td><span class="category-badge" style="--category: #8B7500">Stewardship of Resources</span></td>
+                </tr>
+                <tr>
+                    <td class="archive-date">Dec 23</td>
+                    <td><a href="/A4M">The Quiet Claim</a></td>
+                    <td class="archive-code">A4M</td>
+                    <td><span class="category-badge" style="--category: #9b1b1b">Stewardship of Time</span></td>
+                </tr>
+                <tr>
+                    <td class="archive-date">Dec 22</td>
+                    <td><a href="/5ZJ">Present at the Minimum</a></td>
+                    <td class="archive-code">5ZJ</td>
+                    <td><span class="category-badge" style="--category: #9b1b1b">Stewardship of Time</span></td>
+                </tr>
+                <tr>
+                    <td class="archive-date">Dec 21</td>
+                    <td><a href="/RKA">Double-Booked</a></td>
+                    <td class="archive-code">RKA</td>
+                    <td><span class="category-badge" style="--category: #9b1b1b">Stewardship of Time</span></td>
+                </tr>
+            </tbody>
+            <tbody>
+                <tr class="archive-month"><th colspan="4" scope="rowgroup">February 2026</th></tr>
+                <tr>
+                    <td class="archive-date">Feb 19</td>
+                    <td><a href="/TW0">Not All Dimes Are Equal</a></td>
+                    <td class="archive-code">TW0</td>
+                    <td><span class="category-badge" style="--category: #8B7500">Stewardship of Resources</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
+
+    <footer>
+        <div class="footer-feeds">
+            <a href="/feed.xml">RSS Feed</a> &middot;
+            <a href="/">Latest Strip</a>
+        </div>
+        <div class="footer-license">
+            <strong>Good ideas are worth sharing.</strong>
+            You’re welcome to repost complete, unaltered comics for noncommercial purposes.
+            Please credit A Pair of Dimes and keep the original footer visible.
+            <a href="/sharing/" rel="license">Sharing Guidelines</a>
+        </div>
+        <div class="footer-copyright">
+            &copy; 2026 A Pair of Dimes
+        </div>
+        <script src="https://brand.dauntless.ventures/brand.js"></script>
+    </footer>
+</body>
+</html>
